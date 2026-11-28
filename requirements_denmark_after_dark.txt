@@ -1,0 +1,10 @@
+numpy
+pandas
+geopandas
+shapely
+requests
+rasterio
+scipy
+matplotlib
+earthengine-api
+geemap
